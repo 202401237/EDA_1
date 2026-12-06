@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "age": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 120
+        },
+        {
+          "type": "string",
+          "enum": [
+            "0-14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "20",
+            "21",
+            "22",
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31",
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45",
+            "46",
+            "47",
+            "48",
+            "49",
+            "50",
+            "51",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "57",
+            "58",
+            "59",
+            "60",
+            "61",
+            "62",
+            "63",
+            "64 and over"
+          ]
+        }
+      ]
+    },
+    "tobacco_status": {
+      "enum": [
+        "user",
+        "non_user",
+        "no_preference"
+      ]
+    },
+    "state_code": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "rating_area": {
+      "type": "string",
+      "pattern": "^Rating Area [1-9][0-9]{0,2}$"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^2026-"
+    },
+    "issuer_id": {
+      "type": "string",
+      "enum": [
+        "10091",
+        "11512",
+        "11718",
+        "13484",
+        "13877",
+        "13887",
+        "14002",
+        "15560",
+        "16842",
+        "17414",
+        "17575",
+        "17933",
+        "18167",
+        "18558",
+        "19636",
+        "19898",
+        "20069",
+        "20173",
+        "20305",
+        "20635",
+        "21333",
+        "21525",
+        "22013",
+        "23552",
+        "23603",
+        "25896",
+        "26065",
+        "27248",
+        "29276",
+        "29341",
+        "29678",
+        "29698",
+        "29854",
+        "30252",
+        "30751",
+        "31195",
+        "31274",
+        "31981",
+        "32225",
+        "32753",
+        "33602",
+        "33764",
+        "33863",
+        "33931",
+        "34368",
+        "34762",
+        "34826",
+        "36194",
+        "37758",
+        "37833",
+        "38166",
+        "38344",
+        "38345",
+        "39424",
+        "39520",
+        "40220",
+        "40702",
+        "40788",
+        "41047",
+        "42326",
+        "45480",
+        "45786",
+        "45845",
+        "46944",
+        "47501",
+        "47840",
+        "48121",
+        "48286",
+        "48772",
+        "49004",
+        "49714",
+        "50305",
+        "50328",
+        "53461",
+        "53901",
+        "54172",
+        "54192",
+        "54332",
+        "56503",
+        "56610",
+        "56707",
+        "56766",
+        "57424",
+        "57845",
+        "59025",
+        "60536",
+        "60612",
+        "62141",
+        "62505",
+        "64004",
+        "64353",
+        "66252",
+        "67926",
+        "68398",
+        "68445",
+        "68781",
+        "69443",
+        "69461",
+        "69803",
+        "69842",
+        "70111",
+        "70525",
+        "71667",
+        "71837",
+        "73102",
+        "73107",
+        "73751",
+        "73836",
+        "74313",
+        "74917",
+        "75293",
+        "75841",
+        "76168",
+        "77264",
+        "77552",
+        "77739",
+        "77969",
+        "79475",
+        "79850",
+        "80180",
+        "81413",
+        "85533",
+        "86382",
+        "87226",
+        "87416",
+        "87571",
+        "90714",
+        "90787",
+        "91908",
+        "93078",
+        "94419",
+        "94529",
+        "94968",
+        "96384",
+        "96751",
+        "97176",
+        "97560",
+        "97667",
+        "98185",
+        "98780",
+        "98905",
+        "99248",
+        "99723",
+        "99969"
+      ]
+    },
+    "plan_type": {
+      "type": "string",
+      "enum": [
+        "EPO",
+        "HMO",
+        "POS",
+        "PPO"
+      ]
+    },
+    "metal_level": {
+      "type": "string",
+      "enum": [
+        "Bronze",
+        "Catastrophic",
+        "Expanded Bronze",
+        "Gold",
+        "Platinum",
+        "Silver"
+      ]
+    },
+    "hsa_eligible": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Yes"
+      ]
+    },
+    "national_network": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Yes"
+      ]
+    },
+    "design_type": {
+      "type": "string",
+      "enum": [
+        "Design 1",
+        "Design 2",
+        "Design 3",
+        "Not Applicable"
+      ]
+    },
+    "out_of_service_area": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Yes"
+      ]
+    },
+    "integrated_deductible": {
+      "type": "string",
+      "enum": [
+        "No",
+        "Yes"
+      ]
+    },
+    "deductible_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "medical_deductible_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "drug_deductible_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "moop_usd": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "actuarial_value": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "age",
+    "tobacco_status",
+    "state_code",
+    "rating_area",
+    "effective_date",
+    "issuer_id",
+    "plan_type",
+    "metal_level",
+    "hsa_eligible",
+    "national_network",
+    "design_type",
+    "out_of_service_area",
+    "integrated_deductible",
+    "moop_usd",
+    "actuarial_value"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "integrated_deductible": {
+            "const": "Yes"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "deductible_usd"
+        ],
+        "properties": {
+          "medical_deductible_usd": {
+            "type": "null"
+          },
+          "drug_deductible_usd": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "integrated_deductible": {
+            "const": "No"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "medical_deductible_usd",
+          "drug_deductible_usd"
+        ],
+        "properties": {
+          "deductible_usd": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

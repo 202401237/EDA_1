@@ -1,0 +1,11 @@
+# Optional dependencies for rerunning Health_Insurance_Complete_EDA.ipynb.
+-r requirements.txt
+matplotlib==3.10.3
+seaborn==0.13.2
+statsmodels==0.14.4
+missingno==0.5.2
+catboost==1.2.8
+xgboost-cpu==3.0.2
+shap==0.47.2
+optuna==4.3.0
+jupyterlab==4.4.3

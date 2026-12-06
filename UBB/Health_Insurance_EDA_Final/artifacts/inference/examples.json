@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "reduced": {
+      "age": "21",
+      "tobacco_status": "no_preference",
+      "state_code": "TX",
+      "rating_area": "Rating Area 27",
+      "effective_date": "2026-01-01",
+      "plan_type": "HMO",
+      "metal_level": "Expanded Bronze",
+      "deductible_usd": 4000.0
+    },
+    "full": {
+      "age": "21",
+      "tobacco_status": "no_preference",
+      "state_code": "TX",
+      "rating_area": "Rating Area 27",
+      "effective_date": "2026-01-01",
+      "issuer_id": "47501",
+      "plan_type": "HMO",
+      "metal_level": "Expanded Bronze",
+      "hsa_eligible": "Yes",
+      "national_network": "No",
+      "design_type": "Not Applicable",
+      "out_of_service_area": "No",
+      "integrated_deductible": "Yes",
+      "deductible_usd": 4000.0,
+      "medical_deductible_usd": null,
+      "drug_deductible_usd": null,
+      "moop_usd": 8450.0,
+      "actuarial_value": 0.651342032
+    },
+    "lookup": {
+      "age": "21",
+      "tobacco_status": "no_preference",
+      "state_code": "TX",
+      "rating_area": "Rating Area 27",
+      "effective_date": "2026-01-01",
+      "plan_id": "47501TX0040002"
+    },
+    "published": 371.36
+  },
+  {
+    "id": 2,
+    "reduced": {
+      "age": "30",
+      "tobacco_status": "non_user",
+      "state_code": "MS",
+      "rating_area": "Rating Area 2",
+      "effective_date": "2026-01-01",
+      "plan_type": "HMO",
+      "metal_level": "Expanded Bronze",
+      "deductible_usd": 7250.0
+    },
+    "full": {
+      "age": "30",
+      "tobacco_status": "non_user",
+      "state_code": "MS",
+      "rating_area": "Rating Area 2",
+      "effective_date": "2026-01-01",
+      "issuer_id": "90714",
+      "plan_type": "HMO",
+      "metal_level": "Expanded Bronze",
+      "hsa_eligible": "Yes",
+      "national_network": "No",
+      "design_type": "Not Applicable",
+      "out_of_service_area": "No",
+      "integrated_deductible": "Yes",
+      "deductible_usd": 7250.0,
+      "medical_deductible_usd": null,
+      "drug_deductible_usd": null,
+      "moop_usd": 7250.0,
+      "actuarial_value": 0.6465000000000001
+    },
+    "lookup": {
+      "age": "30",
+      "tobacco_status": "non_user",
+      "state_code": "MS",
+      "rating_area": "Rating Area 2",
+      "effective_date": "2026-01-01",
+      "plan_id": "90714MS0030052"
+    },
+    "published": 604.19
+  },
+  {
+    "id": 3,
+    "reduced": {
+      "age": "40",
+      "tobacco_status": "user",
+      "state_code": "FL",
+      "rating_area": "Rating Area 48",
+      "effective_date": "2026-01-01",
+      "plan_type": "HMO",
+      "metal_level": "Silver",
+      "deductible_usd": 6250.0
+    },
+    "full": {
+      "age": "40",
+      "tobacco_status": "user",
+      "state_code": "FL",
+      "rating_area": "Rating Area 48",
+      "effective_date": "2026-01-01",
+      "issuer_id": "19898",
+      "plan_type": "HMO",
+      "metal_level": "Silver",
+      "hsa_eligible": "No",
+      "national_network": "No",
+      "design_type": "Not Applicable",
+      "out_of_service_area": "Yes",
+      "integrated_deductible": "Yes",
+      "deductible_usd": 6250.0,
+      "medical_deductible_usd": null,
+      "drug_deductible_usd": null,
+      "moop_usd": 8000.0,
+      "actuarial_value": 0.703
+    },
+    "lookup": {
+      "age": "40",
+      "tobacco_status": "user",
+      "state_code": "FL",
+      "rating_area": "Rating Area 48",
+      "effective_date": "2026-01-01",
+      "plan_id": "19898FL0340025"
+    },
+    "published": 878.13
+  },
+  {
+    "id": 4,
+    "reduced": {
+      "age": "55",
+      "tobacco_status": "non_user",
+      "state_code": "MI",
+      "rating_area": "Rating Area 11",
+      "effective_date": "2026-01-01",
+      "plan_type": "HMO",
+      "metal_level": "Gold",
+      "deductible_usd": 0.0
+    },
+    "full": {
+      "age": "55",
+      "tobacco_status": "non_user",
+      "state_code": "MI",
+      "rating_area": "Rating Area 11",
+      "effective_date": "2026-01-01",
+      "issuer_id": "29698",
+      "plan_type": "HMO",
+      "metal_level": "Gold",
+      "hsa_eligible": "No",
+      "national_network": "No",
+      "design_type": "Not Applicable",
+      "out_of_service_area": "Yes",
+      "integrated_deductible": "Yes",
+      "deductible_usd": 0.0,
+      "medical_deductible_usd": null,
+      "drug_deductible_usd": null,
+      "moop_usd": 9200.0,
+      "actuarial_value": 0.8269378575930391
+    },
+    "lookup": {
+      "age": "55",
+      "tobacco_status": "non_user",
+      "state_code": "MI",
+      "rating_area": "Rating Area 11",
+      "effective_date": "2026-01-01",
+      "plan_id": "29698MI0540742"
+    },
+    "published": 1484.91
+  },
+  {
+    "id": 5,
+    "reduced": {
+      "age": "64 and over",
+      "tobacco_status": "user",
+      "state_code": "FL",
+      "rating_area": "Rating Area 1",
+      "effective_date": "2026-01-01",
+      "plan_type": "POS",
+      "metal_level": "Silver",
+      "deductible_usd": null
+    },
+    "full": {
+      "age": "64 and over",
+      "tobacco_status": "user",
+      "state_code": "FL",
+      "rating_area": "Rating Area 1",
+      "effective_date": "2026-01-01",
+      "issuer_id": "30252",
+      "plan_type": "POS",
+      "metal_level": "Silver",
+      "hsa_eligible": "No",
+      "national_network": "No",
+      "design_type": "Not Applicable",
+      "out_of_service_area": "Yes",
+      "integrated_deductible": "No",
+      "deductible_usd": null,
+      "medical_deductible_usd": 3125.0,
+      "drug_deductible_usd": 3000.0,
+      "moop_usd": 8100.0,
+      "actuarial_value": 0.701981708
+    },
+    "lookup": {
+      "age": "64 and over",
+      "tobacco_status": "user",
+      "state_code": "FL",
+      "rating_area": "Rating Area 1",
+      "effective_date": "2026-01-01",
+      "plan_id": "30252FL0140006"
+    },
+    "published": 2783.34
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "methods": {
+    "full": {
+      "point half-width": 132.28494257644888,
+      "whole-plan half-width": 567.1075827876066,
+      "plans": 45,
+      "nominal coverage": 0.9
+    },
+    "reduced": {
+      "point half-width": 173.6387176897481,
+      "whole-plan half-width": 781.1935241696442,
+      "plans": 45,
+      "nominal coverage": 0.9
+    }
+  },
+  "test_coverage": [
+    {
+      "model": "full",
+      "method": "point half-width",
+      "row coverage": 0.6875333376005462,
+      "one per plan": 0.7638888888888888,
+      "all rows in plan": 0.3333333333333333,
+      "supported row coverage": 0.7216603285055425,
+      "mean width USD": 264.56988515289777
+    },
+    {
+      "model": "full",
+      "method": "whole-plan half-width",
+      "row coverage": 0.9798374191896563,
+      "one per plan": 1.0,
+      "all rows in plan": 0.875,
+      "supported row coverage": 0.9785311648731019,
+      "mean width USD": 1112.7654800601642
+    },
+    {
+      "model": "reduced",
+      "method": "point half-width",
+      "row coverage": 0.7665407838870042,
+      "one per plan": 0.9027777777777778,
+      "all rows in plan": 0.3333333333333333,
+      "supported row coverage": 0.7665407838870042,
+      "mean width USD": 347.2774353794961
+    },
+    {
+      "model": "reduced",
+      "method": "whole-plan half-width",
+      "row coverage": 0.9915935906462694,
+      "one per plan": 1.0,
+      "all rows in plan": 0.9166666666666666,
+      "supported row coverage": 0.9915935906462694,
+      "mean width USD": 1465.8012953703023
+    }
+  ]
+}

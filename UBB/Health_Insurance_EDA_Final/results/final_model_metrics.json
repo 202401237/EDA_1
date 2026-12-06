@@ -1,0 +1,103 @@
+{
+  "models": {
+    "full": {
+      "model": "LightGBM reference champion",
+      "rows": 46869,
+      "plans": 72,
+      "all": {
+        "MAE": 123.43046509393957,
+        "MSE": 35106.061824293974,
+        "RMSE": 187.3661170657437,
+        "R2": 0.8936408037909059,
+        "MedAE": 73.41049241031305,
+        "MAPE_pct": 12.742976669406334,
+        "bias": 10.771116600900953,
+        "plan_balanced_MAE": 93.91243457913839
+      },
+      "supported": {
+        "MAE": 116.75594818676369,
+        "MSE": 33917.33301936212,
+        "RMSE": 184.16659039945904,
+        "R2": 0.906499227217737,
+        "MedAE": 64.32729076878081,
+        "MAPE_pct": 11.506351511468422,
+        "bias": 23.300392783984616,
+        "plan_balanced_MAE": 82.87899869459933
+      },
+      "supported_count": 37077,
+      "supported_fraction": 0.7910772578890098,
+      "prior_support_fraction": 0.12295973884657237,
+      "refit_seconds": 5.315985402000024,
+      "inference_ms_per_1000": 8.190713456657003
+    },
+    "reduced": {
+      "model": "Reduced 8",
+      "rows": 46869,
+      "plans": 72,
+      "all": {
+        "MAE": 126.63877482246667,
+        "MSE": 37345.887770088746,
+        "RMSE": 193.25084157666365,
+        "R2": 0.886854907713034,
+        "MedAE": 80.09881710156924,
+        "MAPE_pct": 12.670300575514249,
+        "bias": 5.43291364107817,
+        "plan_balanced_MAE": 97.96026455293264
+      },
+      "supported": {
+        "MAE": 126.63877482246667,
+        "MSE": 37345.887770088746,
+        "RMSE": 193.25084157666365,
+        "R2": 0.886854907713034,
+        "MedAE": 80.09881710156924,
+        "MAPE_pct": 12.670300575514249,
+        "bias": 5.43291364107817,
+        "plan_balanced_MAE": 97.96026455293264
+      },
+      "supported_count": 46869,
+      "supported_fraction": 1.0,
+      "prior_support_fraction": 0.46681175190424373,
+      "refit_seconds": 4.40992587300002,
+      "inference_ms_per_1000": 6.6458768695713015
+    }
+  },
+  "intervals": [
+    {
+      "model": "full",
+      "method": "point half-width",
+      "row coverage": 0.6875333376005462,
+      "one per plan": 0.7638888888888888,
+      "all rows in plan": 0.3333333333333333,
+      "supported row coverage": 0.7216603285055425,
+      "mean width USD": 264.56988515289777
+    },
+    {
+      "model": "full",
+      "method": "whole-plan half-width",
+      "row coverage": 0.9798374191896563,
+      "one per plan": 1.0,
+      "all rows in plan": 0.875,
+      "supported row coverage": 0.9785311648731019,
+      "mean width USD": 1112.7654800601642
+    },
+    {
+      "model": "reduced",
+      "method": "point half-width",
+      "row coverage": 0.7665407838870042,
+      "one per plan": 0.9027777777777778,
+      "all rows in plan": 0.3333333333333333,
+      "supported row coverage": 0.7665407838870042,
+      "mean width USD": 347.2774353794961
+    },
+    {
+      "model": "reduced",
+      "method": "whole-plan half-width",
+      "row coverage": 0.9915935906462694,
+      "one per plan": 1.0,
+      "all rows in plan": 0.9166666666666666,
+      "supported row coverage": 0.9915935906462694,
+      "mean width USD": 1465.8012953703023
+    }
+  ],
+  "exact_catalogue_rows": 2332536
+}

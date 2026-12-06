@@ -1,0 +1,13 @@
+# Python 3.12, 64 bit. Required by Premium_Prediction_Demo.ipynb.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+lightgbm==4.6.0
+joblib==1.5.3
+pyarrow==20.0.0
+ipython==8.37.0
+ipykernel==6.29.5
+ipywidgets==8.1.7
+nbformat==5.10.4
+nbclient==0.10.2
