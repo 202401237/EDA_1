@@ -10,6 +10,17 @@
 
 ---
 
+## Live Application Demo
+
+**Website:** [Insurance Intelligence – Live Demo](https://shield-health-frontend-ol4s.vercel.app/)
+
+Explore our interactive web application for insurance premium
+estimation, risk assessment, underwriting analysis, customer
+churn evaluation, and data-driven decision support.
+
+The application demonstrates the practical implementation of
+our Exploratory Data Analysis (EDA) and Machine Learning model.
+
 ## 1. Project Title & Overview
 **Insurance Intelligence** is an enterprise-grade decision-support and predictive pricing platform designed for actuarial risk assessment, underwriting governance, customer churn forecasting, and insurance policy pricing.
 
