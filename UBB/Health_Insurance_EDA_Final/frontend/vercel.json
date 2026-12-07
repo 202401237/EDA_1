@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/eda", "destination": "/index.html" },
+    { "source": "/eda/", "destination": "/index.html" }
+  ]
+}

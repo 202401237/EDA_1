@@ -1,6 +1,8 @@
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { ArrowUpRight, ChartNoAxesCombined, Database, ShieldPlus, SlidersHorizontal } from 'lucide-react'
 import { Calculator } from './Calculator'
+
+const EdaPage = lazy(() => import('./eda/EdaPage'))
 
 const questions = [
   ['How is my premium estimated?', 'The trained LightGBM model estimates a monthly premium from the age band, location, tobacco rate and plan details you select. The Full model uses additional plan features.'],
@@ -17,15 +19,15 @@ const steps = [
   { Icon: ChartNoAxesCombined, title: 'A range you can plan around.', detail: 'See monthly and annualized amounts with an estimated range when available.' },
 ]
 
-function Brand() {
-  return <a className="brand" href="#top" aria-label="Shield home">
+function Brand({ home = '' }: { home?: string }) {
+  return <a className="brand" href={`${home}#top`} aria-label="Shield home">
     <span className="brand-mark"><ShieldPlus size={18} strokeWidth={1.6} aria-hidden="true" /></span>
     <span>Shield</span>
   </a>
 }
 
-function EstimateLink({ children = 'Estimate my premium', small = false }: { children?: string; small?: boolean }) {
-  return <a className={small ? 'button button-small' : 'button'} href="#estimate">
+function EstimateLink({ children = 'Estimate my premium', small = false, home = '' }: { children?: string; small?: boolean; home?: string }) {
+  return <a className={small ? 'button button-small' : 'button'} href={`${home}#estimate`}>
     {children}<ArrowUpRight size={15} strokeWidth={1.7} aria-hidden="true" />
   </a>
 }
@@ -51,8 +53,11 @@ function FAQ() {
 }
 
 export function App() {
+  const eda = ['/eda', '/eda/'].includes(window.location.pathname)
+  const home = eda ? '/' : ''
+
   useEffect(() => {
-    if (typeof IntersectionObserver === 'undefined' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (eda || typeof IntersectionObserver === 'undefined' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     const observer = new IntersectionObserver(entries => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue
@@ -62,20 +67,23 @@ export function App() {
     }, { threshold: 0.18 })
     document.querySelectorAll('[data-reveal]').forEach(node => observer.observe(node))
     return () => observer.disconnect()
-  }, [])
+  }, [eda])
 
   return <>
     <a href="#main" className="skip-link">Skip to content</a>
     <header id="top">
       <nav className="shell navigation" aria-label="Main navigation">
-        <Brand />
+        <Brand home={home} />
         <div className="nav-links">
-          <a href="#how">How it works</a>
-          <EstimateLink small>Estimate premium</EstimateLink>
+          <a href={`${home}#how`}>How it works</a>
+          <a href="/eda" className="nav-eda" aria-current={eda ? 'page' : undefined}>Detailed EDA</a>
+          <EstimateLink small home={home}>Estimate premium</EstimateLink>
         </div>
       </nav>
     </header>
-    <main id="main">
+    {eda ? <Suspense fallback={<main id="main" className="shell" aria-busy="true"><p role="status">Loading research canvas…</p></main>}>
+      <EdaPage />
+    </Suspense> : <main id="main">
       <section className="shell hero" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="hero-label">Health Insurance Intelligence</p>
@@ -115,12 +123,12 @@ export function App() {
         <p>Explore your premium before you choose a plan.</p>
         <EstimateLink />
       </section>
-    </main>
+    </main>}
     <footer className="footer">
       <div className="shell">
         <div className="footer-main">
-          <div><Brand /><p>Health insurance intelligence for the<br className="footer-break" /> 2026 U.S. Marketplace.</p></div>
-          <div><h2>Explore</h2><a href="#estimate">Premium calculator</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+          <div><Brand home={home} /><p>Health insurance intelligence for the<br className="footer-break" /> 2026 U.S. Marketplace.</p></div>
+          <div><h2>Explore</h2><a href={`${home}#estimate`}>Premium calculator</a><a href={`${home}#how`}>How it works</a><a href={`${home}#faq`}>FAQ</a></div>
           <div><h2>Project</h2><a href="https://www.cms.gov/marketplace/resources/data/public-use-files">CMS Public Use Files</a><span>IT462 EDA · Dhirubhai Ambani University</span></div>
         </div>
         <div className="footer-bottom"><span>© 2026 Shield</span><span>Academic project · Pre-subsidy premium estimates in USD</span></div>
